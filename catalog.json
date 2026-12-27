@@ -1,0 +1,26 @@
+[
+  {
+    "id": "sakura_os",
+    "name": "SakuraOS Launcher",
+    "category": "Лаунчеры, темы и кастомизация",
+    "platform": "Android / ПК",
+    "version": "1.2.0",
+    "size": "24 МБ",
+    "accent": "#FF4D8D",
+    "icon": "🌸",
+    "desc": "Фирменный лаунчер с кастомизацией тем, шторки управления и выреза под камеру.",
+    "url": "https://github.com"
+  },
+  {
+    "id": "cat_clicker",
+    "name": "Cat Clicker: Sakura Edition",
+    "category": "Игры",
+    "platform": "Windows / Android",
+    "version": "1.0.5",
+    "size": "18 МБ",
+    "accent": "#FF9500",
+    "icon": "🐱",
+    "desc": "Яркий кликер с прокачкой, авто-кормушками и сохранением прогресса.",
+    "url": "https://github.com"
+  }
+]

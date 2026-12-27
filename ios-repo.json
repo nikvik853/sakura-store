@@ -1,0 +1,21 @@
+{
+  "name": "Sakura Store iOS Repo",
+  "identifier": "com.sakura.store.repo",
+  "subtitle": "Официальный IPA репозиторий Sakura Store",
+  "description": "Приложения, игры и кастомизация для iPhone и iPad",
+  "tintColor": "#FF4D8D",
+  "apps": [
+    {
+      "name": "Sakura App Demo",
+      "bundleIdentifier": "com.sakura.demo",
+      "developerName": "Sakura Team",
+      "version": "1.0.0",
+      "versionDate": "2026-12-27",
+      "versionDescription": "Первый релиз в репозитории Sakura Store.",
+      "downloadURL": "https://github.com",
+      "localizedDescription": "Демонстрационное приложение из репозитория Sakura Store.",
+      "tintColor": "#FF4D8D",
+      "size": 15000000
+    }
+  ]
+}
